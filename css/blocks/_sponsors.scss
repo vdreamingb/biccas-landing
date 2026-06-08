@@ -1,0 +1,36 @@
+.sponsors {
+  padding-bottom: 130px;
+
+  @media (max-width: 768px) {
+    padding-bottom: 70px;
+  }
+}
+
+.sponsor-logos {
+  margin-top: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  @media (max-width: 894px) {
+    margin-top: 36px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+  }
+
+  @media (max-width: 480px) {
+    gap: 16px;
+  }
+}
+
+.sponsor-logo {
+  @media (max-width: 768px) {
+    max-width: 100px;
+    width: 100%;
+  }
+
+  @media (max-width: 480px) {
+    max-width: 80px;
+  }
+}

@@ -1,0 +1,25 @@
+@import url(https://fonts.googleapis.com/css?family=Inter:100,200,300,regular,500,600,700,800,900,100italic,200italic,300italic,italic,500italic,600italic,700italic,800italic,900italic);
+
+body {
+  font-family: "Inter", sans-serif;
+}
+
+.container {
+  max-width: 1190px;
+  padding: 0px 15px;
+  margin: 0 auto;
+}
+
+a {
+  color: inherit;
+  cursor: pointer;
+}
+
+.title {
+  font-size: $section-title-size;
+  font-weight: 600;
+}
+
+button {
+  cursor: pointer;
+}

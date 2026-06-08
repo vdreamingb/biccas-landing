@@ -1,0 +1,81 @@
+.benefits {
+  position: relative;
+  overflow: hidden;
+
+  .circle {
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background-color: $accent-color;
+    filter: blur(400px);
+    bottom: -400px;
+    right: -300px;
+  }
+}
+
+.benefits-inner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.benefits-left {
+  max-width: 480px;
+}
+
+.benefits-list {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  list-style: none;
+  margin-top: 50px;
+}
+
+.benefits-item {
+  display: flex;
+  align-items: center;
+  &::before {
+    content: url("./../../img/Subtract.png");
+    margin-right: 10px;
+  }
+}
+
+@media (max-width: 768px) {
+  .benefits {
+    .circle {
+      width: 300px;
+      height: 300px;
+      filter: blur(200px);
+      bottom: -200px;
+      right: -150px;
+    }
+  }
+
+  .benefits-inner {
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+  }
+
+  .benefits-left {
+    max-width: 100%;
+    width: 100%;
+  }
+
+  .benefits-list {
+    margin-top: 30px;
+    gap: 20px;
+  }
+
+  .benefit-img {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .benefits-list {
+    gap: 16px;
+  }
+}

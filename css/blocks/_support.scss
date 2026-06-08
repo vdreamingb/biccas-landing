@@ -1,0 +1,166 @@
+$star-color: #f5a623;
+$icon-bg: #f0faf5;
+
+section.support {
+  padding: 80px 0;
+  background-color: #f9f8fe;
+
+  .support-container {
+    margin: 0 auto;
+    display: flex;
+    gap: 80px;
+    align-items: flex-start;
+  }
+
+  .support-left {
+    max-width: 630px;
+
+    h2 {
+      font-size: 50px;
+      font-weight: 700;
+      color: $black;
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .support-desc {
+      font-size: 16px;
+      color: $desc-color;
+      line-height: 1.7;
+      margin-bottom: 40px;
+      font-weight: 500;
+    }
+
+    .ratings {
+      display: flex;
+      gap: 48px;
+    }
+
+    .rating-item {
+      .stars {
+        display: flex;
+        gap: 3px;
+        margin-bottom: 6px;
+
+        span {
+          font-size: 25px;
+          color: $star-color;
+
+          &.star-empty {
+            color: #ddd;
+          }
+        }
+      }
+
+      p {
+        font-size: 16px;
+        color: $desc-color;
+        margin: 2px 0;
+
+        strong {
+          color: $black;
+          font-weight: 600;
+        }
+      }
+
+      .brand {
+        font-size: 16px;
+        color: $desc-color;
+        font-weight: 500;
+      }
+    }
+  }
+
+  .support-right {
+    max-width: 509px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 33px;
+  }
+
+  .feature-item {
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+
+    .feature-icon {
+      background-color: $white;
+      height: 60px;
+      width: 60px;
+      flex-shrink: 0;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0px 4px 9px rgba(0, 0, 0, 0.1);
+    }
+
+    .feature-text {
+      h4 {
+        font-size: 28px;
+        font-weight: 700;
+        color: $black;
+        margin: 0 0 6px;
+      }
+
+      p {
+        font-size: 16px;
+        color: $desc-color;
+        margin: 0;
+        font-weight: 500;
+      }
+    }
+  }
+}
+
+@media (max-width: 768px) {
+  section.support {
+    padding: 50px 0;
+
+    .support-container {
+      flex-direction: column;
+      gap: 40px;
+    }
+
+    .support-left {
+      max-width: 100%;
+
+      h2 {
+        font-size: 34px;
+      }
+
+      .ratings {
+        gap: 24px;
+      }
+    }
+
+    .support-right {
+      max-width: 100%;
+      gap: 24px;
+    }
+
+    .feature-item {
+      .feature-text {
+        h4 {
+          font-size: 22px;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 480px) {
+  section.support {
+    .support-left {
+      h2 {
+        font-size: 28px;
+      }
+
+      .ratings {
+        flex-direction: column;
+        gap: 20px;
+      }
+    }
+  }
+}
